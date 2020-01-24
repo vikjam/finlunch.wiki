@@ -7,6 +7,8 @@ Welcome to the finlunch wiki!
    - Server: ftp.dialup.mit.edu
    - Username: your-mit-username
    - Password: your-mit-password
-4. If you use cyberduck, this will prompt a popup requiring additional login credentials. Go to your Duomobile and click downarrow button. Enter this 6 digit code to log-in. 
+   * Note that if you use Cyberduck, this will prompt a popup requiring additional login credentials. Go to your Duo Mobile and click the down arrow button. Enter this 6 digit code to log-in. 
 4. Navigate to the following folder: `/afs/athena.mit.edu/org/f/finlunch`.
-5. If you'd like to change the time and location, just edit `index.html`.
+5. If you'd like to change the time and location, then edit with a text editor `index.html`.
+   - [Textmate (macOS)](https://macromates.com/) and [Notepad++ (Windows)](https://notepad-plus-plus.org/downloads/) are simple lightweight text editors.
+   - [Atom](https://atom.io/), [VS Code](https://code.visualstudio.com/), and [Brackets](http://brackets.io/) are popular cross-platform text editors with lots of features.
